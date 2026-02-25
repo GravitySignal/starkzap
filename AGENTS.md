@@ -105,6 +105,7 @@ Format:
 <project_specific_guards>
 - Never hand-edit generated preset files; run scripts.
 - Treat `docs/api/**` and `docs/export/**` as generated outputs.
+- Treat `.claude/skills/starkzap-sdk/**` as a mirrored skill; sync via `npm run skill:starkzap:sync`.
 - Never commit secrets from `.env*`.
 - Require human approval for publish/release or dependency changes.
 </project_specific_guards>
