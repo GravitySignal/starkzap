@@ -83,6 +83,8 @@ The main output is a typed ESM library built from `src/` and exported via `src/i
 | Generate validator presets | `npm run generate:validators` / `npm run generate:validators:sepolia` | Requires `VOYAGER_API_KEY` |
 | API docs | `npm run docs:api` | TypeDoc output to `docs/api/` |
 | Export docs bundle | `npm run docs:export` | Rebuilds `docs/export/` |
+| Sync mirrored Starkzap skill | `npm run skill:starkzap:sync` | Pulls `.claude/skills/starkzap-sdk` from `keep-starknet-strange/starknet-agentic` |
+| Check mirrored Starkzap skill | `npm run skill:starkzap:check` | Fails if local mirror drifts from pinned upstream commit |
 </commands>
 
 <workflows>
@@ -143,4 +145,5 @@ DO NOT modify manually:
 - `skills/integration-testing.md`
 - `skills/presets-regeneration.md`
 - `skills/docs-export.md`
+- `skills/starkzap-sdk/SKILL.md`
 </skills>
